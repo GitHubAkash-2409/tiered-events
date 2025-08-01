@@ -1,18 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Tier-Based Event Showcase
 
-## Getting Started
+## 🎯 Overview
+Responsive Next.js 14 app with Clerk authentication and Supabase backend.  
+Users have tiers (free, silver, gold, platinum) and see events up to their tier. Locked higher-tier events show a prompt to upgrade.
 
-First, run the development server:
+---
+
+## ⚙️ Setup Instructions
+
+### 1. Prerequisites
+- Node.js v20+ (recommend)
+- npm
+- Supabase account
+- Clerk.dev account
+
+---
+
+### 2. Clone & Install
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/GitHubAkash-2409/tiered-events.git
+cd tiered-events
+npm install
+
 ```
+
+### 3. Demo User Credential
+
+username - akash
+password - w1k1us3r
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
